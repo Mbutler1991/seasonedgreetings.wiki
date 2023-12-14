@@ -21,7 +21,7 @@ As mentioned above, any changes you make in your forked repo won't affect the or
 1. In the terminal run the following command:
 
     ```bash
-    git remote add upstream https://github.com/Mbutler1991/seasonedgreetings/wiki/_new.git
+    git remote add upstream https://github.com/Mbutler1991/seasonedgreetings.git
     ```
 
     This command lets your editor know what repo is the upstream, and allows them to 'connect' with each other. 
