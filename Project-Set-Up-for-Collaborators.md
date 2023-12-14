@@ -31,8 +31,8 @@ As mentioned above, any changes you make in your forked repo won't affect the or
     ```bash
     git remote -v
 
-    origin    https://github.com/<YOUR_USERNAME>/** CHANGE this-is-the-way.git (fetch)
-    origin    https://github.com/<YOUR_USERNAME>/** CHANGE this-is-the-way.git (push)
+    origin    https://github.com/<YOUR_USERNAME>/ seasonedgreetings.git (fetch)
+    origin    https://github.com/<YOUR_USERNAME>/ seasonedgreetings.git (push)
     upstream  https://github.com/Mbutler1991/seasonedgreetings.git (fetch)
     upstream  https://github.com/Mbutler1991/seasonedgreetings.git (push)
     ```
