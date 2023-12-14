@@ -1,4 +1,4 @@
-## Meet Team **team name here**
+## Meet Team
 
 
 ### Caylin Dewey
