@@ -43,6 +43,8 @@ Code Institute alumna and hackteam member. Working as a Junior Software Develope
 
 ### Mark Butler
 
+Project Scrum Master.
+
 Code institute student currently working on PP3, reluctant business owner of Lets Start Direct Recruitment until I get a job in the tech world and can fully make the change.
 
 <img src="https://media.licdn.com/dms/image/C5603AQGIFBm0yue7LQ/profile-displayphoto-shrink_800_800/0/1622624508099?e=1707955200&v=beta&t=J-smuqrTQDZDlQjVCTKzOxsCeTlo3dIPK4XJDi2qsuk" height="200" />
