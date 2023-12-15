@@ -13,7 +13,7 @@ Aspiring Junior Fullstack Developer | Passionate about Coding and Continuous Lea
 
 ### Emily Rosenberg
 
-**Blurb about team member to go here**
+Hi! I’m delighted to be working with this team in my first hackathon. My squiggly career path includes writing, research, making and designing costumes, and working backstage. But the tech industry is my favorite so far!
 
 <img src="https://avatars.githubusercontent.com/u/144684086?v=4" height="200" />
 
