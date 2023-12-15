@@ -3,7 +3,7 @@
 
 ### Caylin Dewey
 
-**Blurb about team member to go here**
+Aspiring Junior Fullstack Developer | Passionate about Coding and Continuous Learning | Ready to Contribute to Tech Innovations
 
 <img src="https://avatars.githubusercontent.com/u/139876591?v=4" height="200" />
 
