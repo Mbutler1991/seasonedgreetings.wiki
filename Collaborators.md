@@ -55,7 +55,7 @@ Code institute student currently working on PP3, reluctant business owner of Let
 
 ### Yakiv Brychuk
 
-**Blurb about team member to go here**
+Enrolled in the FullStack Developer course at Code Institute, diligently working on PP2, fervently enthusiastic about the tech world, aspiring to contribute to cutting-edge tech innovations.
 
 <img src="https://media.licdn.com/dms/image/C4D03AQFHoVEjbhjBXg/profile-displayphoto-shrink_800_800/0/1594716383170?e=1707955200&v=beta&t=mK4CJP1XSztgtvD_sdT3-91Uvk62RMPQzEB7kY2F-CA" height="200" />
 
