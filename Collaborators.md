@@ -23,7 +23,7 @@ Hi! I’m delighted to be working with this team in my first hackathon. My squig
 
 ### Jonathan Zakrisson
 
-**Blurb about team member to go here**
+Code Institute alumnus currently studying Software Development at IU - Internationale Hochschule, avid gamer and traveller!
 
 <img src="https://ca.slack-edge.com/T0L30B202-U046C0Q9XDM-e919443f8f19-512" height="200" />
 
