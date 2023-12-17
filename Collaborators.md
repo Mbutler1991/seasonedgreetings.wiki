@@ -1,4 +1,4 @@
-## Meet Team
+## Meet Team The Six Seasons
 
 
 ### Caylin Dewey
@@ -13,7 +13,7 @@ Aspiring Junior Fullstack Developer | Passionate about Coding and Continuous Lea
 
 ### Emily Rosenberg
 
-Hi! I’m delighted to be working with this team in my first hackathon. My squiggly career path includes writing, research, making and designing costumes, and working backstage. But the tech industry is my favorite so far!
+Hi! I’m delighted to be working with this team in my first hackathon. My squiggly career path includes writing, research, making and designing costumes, and working backstage. But the tech industry is my favourite so far!
 
 <img src="https://avatars.githubusercontent.com/u/144684086?v=4" height="200" />
 
